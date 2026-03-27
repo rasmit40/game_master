@@ -1,0 +1,8 @@
+label: Replace Me
+default_role: role_name
+role_keywords:
+  role_name: keyword1,keyword2
+role_templates:
+  role_name:
+    stat_name: 0
+suggested_system_fields: field_one,field_two

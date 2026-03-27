@@ -1,0 +1,37 @@
+[project]
+name = "tabletop-master"
+version = "0.1.0"
+description = "Local-first tabletop RPG game master assistant"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pyyaml>=6.0",
+  "PyQt5>=5.15.10",
+  "pypdf>=4.2.0",
+]
+
+[project.optional-dependencies]
+openai = [
+  "openai>=1.30.0",
+]
+build = [
+  "pyinstaller>=6.0",
+  "pytest>=8.0",
+]
+docx = [
+  "python-docx>=1.1.0",
+]
+pdf = [
+  "pypdf>=4.2.0",
+]
+
+[project.scripts]
+tabletop-master = "app.main:main"
+tabletop-master-ingest = "app.cli_ingest:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]

@@ -1,0 +1,12 @@
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pyyaml>=6.0
+  - pyqt>=5.15
+  - pypdf>=4.2.0
+  - pyinstaller>=6.0
+  - pytest>=8.0
+  - pip:
+      - -e .

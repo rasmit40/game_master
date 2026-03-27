@@ -1,0 +1,69 @@
+providers:
+  offline:
+    backend: offline
+    description: Deterministic fallback for local prototype work without network access.
+  openai:
+    backend: openai_http
+    default_base_url: https://api.openai.com/v1
+    default_api_key_env: OPENAI_API_KEY
+    requires_api_key: true
+    default_model: gpt-5
+    recommended_models:
+      - gpt-5
+      - gpt-4.1
+      - gpt-4.1-mini
+    description: Direct API access using the OpenAI Responses API.
+  local-openai:
+    backend: openai_http
+    default_base_url: ""
+    default_api_key_env: LOCAL_OPENAI_API_KEY
+    requires_api_key: false
+    default_model: ""
+    recommended_models:
+      - Qwen/Qwen2.5-7B-Instruct
+      - Qwen/Qwen2.5-14B-Instruct
+      - mistralai/Mistral-7B-Instruct-v0.3
+      - microsoft/Phi-3-mini-4k-instruct
+      - meta-llama/Llama-3.1-8B-Instruct
+    aliases:
+      - local
+      - openai-compatible
+    description: Generic OpenAI-compatible local or self-hosted endpoint.
+  ollama:
+    backend: openai_http
+    default_base_url: http://localhost:11434/v1
+    default_api_key_env: LOCAL_OPENAI_API_KEY
+    requires_api_key: false
+    default_model: qwen2.5
+    recommended_models:
+      - qwen2.5
+      - qwen2.5:14b
+      - mistral
+      - phi3:mini
+      - llama3.1
+    description: Ollama OpenAI-compatible local endpoint.
+  lmstudio:
+    backend: openai_http
+    default_base_url: http://localhost:1234/v1
+    default_api_key_env: LOCAL_OPENAI_API_KEY
+    requires_api_key: false
+    default_model: Qwen/Qwen2.5-7B-Instruct
+    recommended_models:
+      - Qwen/Qwen2.5-7B-Instruct
+      - Qwen/Qwen2.5-14B-Instruct
+      - mistralai/Mistral-7B-Instruct-v0.3
+      - microsoft/Phi-3-mini-4k-instruct
+      - meta-llama/Llama-3.1-8B-Instruct
+    description: LM Studio OpenAI-compatible local endpoint.
+  codex:
+    backend: codex_cli
+    default_model: gpt-5.3-codex
+    recommended_models:
+      - gpt-5.3-codex
+      - gpt-5.2-codex
+      - gpt-5.1-codex
+      - codex-mini-latest
+    aliases:
+      - codex-cli
+      - chatgpt-login
+    description: Uses local Codex CLI authentication/session (for ChatGPT-login based runtime use).

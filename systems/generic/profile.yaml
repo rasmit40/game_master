@@ -1,0 +1,41 @@
+label: Generic Adventure
+default_role: adventurer
+role_keywords:
+  scout: scout,ranger,thief,tracker,courier
+  warrior: warrior,soldier,guard,mercenary,fighter
+  scholar: scholar,scribe,sage,researcher,alchemist
+  mystic: mystic,priest,witch,seer,oracle
+  speaker: speaker,diplomat,bard,envoy,merchant
+  adventurer: delver,explorer,adventurer,raider
+role_templates:
+  scout:
+    agility: 2
+    wit: 1
+    might: 0
+    presence: 0
+  warrior:
+    might: 2
+    agility: 1
+    wit: 0
+    presence: 0
+  scholar:
+    wit: 2
+    presence: 1
+    agility: 0
+    might: 0
+  mystic:
+    presence: 2
+    wit: 1
+    agility: 0
+    might: 0
+  speaker:
+    presence: 2
+    agility: 1
+    wit: 0
+    might: 0
+  adventurer:
+    agility: 1
+    wit: 1
+    might: 1
+    presence: 0
+suggested_system_fields: gear,look,origin

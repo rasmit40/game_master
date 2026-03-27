@@ -1,0 +1,19 @@
+# Relative paths resolve under the user's writable app directory.
+data_dir: data
+retrieval_max_chunks: 6
+story_update_interval_turns: 4
+provider:
+  name: offline
+  model: ""
+  api_key_env: OPENAI_API_KEY
+  base_url: ""
+  reasoning_effort: ""
+  workspace_agentic: false
+# Leave this block out to use the runtime provider for ingest/extraction.
+# ingest_provider:
+#   name: local-openai
+#   model: ""
+#   api_key_env: ""
+#   base_url: "http://localhost:11434/v1"
+#   reasoning_effort: ""
+#   workspace_agentic: false

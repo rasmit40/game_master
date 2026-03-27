@@ -1,0 +1,36 @@
+__pycache__/
+.pytest_cache/
+.pytest_cache_local/
+.pytest_tmp/
+.conda/
+.localapp/
+
+# Build outputs
+build/
+dist/
+
+# Runtime logs and scratch space
+runtime_logs/
+runtime_tmp/
+.tmp*/
+.tmp/
+.tmp2/
+tmp_*/
+tmp*/
+tmp_edit_cycle.txt
+tmp_test_probe/
+pytest-cache-files-*/
+
+# User-generated app state
+campaigns/
+modules/
+processed_rules/
+rulebooks/
+
+# Local rulebook drops and other non-sample source assets
+data/rulebooks/load_rulebooks/
+
+# Optional local envs / editor noise
+.venv/
+venv/
+.mypy_cache/

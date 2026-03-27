@@ -1,0 +1,123 @@
+generic:
+  label: Generic Adventure
+  role_keywords:
+    scout: scout,ranger,thief,tracker,courier
+    warrior: warrior,soldier,guard,mercenary,fighter
+    scholar: scholar,scribe,sage,researcher,alchemist
+    mystic: mystic,priest,witch,seer,oracle
+    speaker: speaker,diplomat,bard,envoy,merchant
+    adventurer: delver,explorer,adventurer,raider
+  role_templates:
+    scout:
+      agility: 2
+      wit: 1
+      might: 0
+      presence: 0
+    warrior:
+      might: 2
+      agility: 1
+      wit: 0
+      presence: 0
+    scholar:
+      wit: 2
+      presence: 1
+      agility: 0
+      might: 0
+    mystic:
+      presence: 2
+      wit: 1
+      agility: 0
+      might: 0
+    speaker:
+      presence: 2
+      agility: 1
+      wit: 0
+      might: 0
+    adventurer:
+      agility: 1
+      wit: 1
+      might: 1
+      presence: 0
+  default_role: adventurer
+  suggested_system_fields: gear,look,origin
+pbta:
+  label: Powered by the Apocalypse
+  role_keywords:
+    brainer: brainer,psychic,telepath
+    hardholder: hardholder,leader,warlord
+    operator: operator,fixer,smuggler
+    battlebabe: battlebabe,duelist,gunfighter
+    savvyhead: savvyhead,mechanic,tinkerer
+  role_templates:
+    brainer:
+      cool: 0
+      hard: -1
+      hot: 1
+      sharp: 2
+      weird: 2
+    hardholder:
+      cool: 1
+      hard: 2
+      hot: 1
+      sharp: 1
+      weird: -1
+    operator:
+      cool: 1
+      hard: 1
+      hot: 2
+      sharp: 1
+      weird: -1
+    battlebabe:
+      cool: 2
+      hard: 1
+      hot: 2
+      sharp: 0
+      weird: -1
+    savvyhead:
+      cool: 0
+      hard: -1
+      hot: 1
+      sharp: 2
+      weird: 1
+  default_role: operator
+  suggested_system_fields: playbook,hx,gear,look,moves
+osr:
+  label: Old-School Fantasy
+  role_keywords:
+    fighter: fighter,warrior,mercenary,guard
+    thief: thief,scout,rogue,cutpurse
+    cleric: cleric,priest,templar
+    magic-user: wizard,mage,magic-user,scholar
+    dwarf: dwarf
+    elf: elf
+  role_templates:
+    fighter:
+      str: 13
+      dex: 10
+      con: 12
+      int: 9
+      wis: 9
+      cha: 10
+    thief:
+      str: 9
+      dex: 13
+      con: 10
+      int: 11
+      wis: 9
+      cha: 10
+    cleric:
+      str: 10
+      dex: 9
+      con: 11
+      int: 9
+      wis: 13
+      cha: 10
+    magic-user:
+      str: 8
+      dex: 10
+      con: 9
+      int: 13
+      wis: 10
+      cha: 9
+  default_role: fighter
+  suggested_system_fields: class,level,ac,hp,equipment,spells
